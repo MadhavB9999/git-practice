@@ -1,2 +1,3 @@
 # git-practice
-#Get an pull-badges
+#Get an pull-badge
+#Get an olo-badge
